@@ -10,12 +10,11 @@
 
 1. **Make a free GitHub account** → https://github.com/signup
 2. **Open this link** → https://codespaces.new/l1ght-man/dvwa-lab
-3. **Wait ~2–3 minutes.** DVWA opens in a new tab.
+3. **Wait ~2–3 minutes.** DVWA opens in a new tab, already set up.
 4. **Log in:** username `admin`, password `password`
-5. Click **Create / Reset Database** at the bottom of the setup page, then log in again.
-6. Open **DVWA Security**, set the level to **Low**, Submit. Now pick a module on the left and hack it.
+5. Open **DVWA Security**, set the level to **Low**, Submit. Now pick a module on the left and hack it.
 
-Your copy is private to you and separate from everyone else's.
+The database sets itself up for you — there's no setup page to click through. Your copy is private to you and separate from everyone else's.
 
 ### Step 1 — Click "Create codespace"
 
@@ -31,13 +30,7 @@ Nothing to do but wait.
 
 ![DVWA login](docs/03-login.png)
 
-### Step 4 — Click "Create / Reset Database"
-
-One-time setup. Then log back in.
-
-![Create / Reset Database](docs/04-setup.png)
-
-### Step 5 — Pick a module and hack it
+### Step 4 — Pick a module and hack it
 
 Set **DVWA Security → Low** first, then work through SQL Injection, XSS, File Upload, Brute Force, and the rest.
 
