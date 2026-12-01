@@ -2,7 +2,8 @@
   "name": "DVWA Lab",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/sshd:1": {}
   },
   "onCreateCommand": "docker compose pull",
   "postStartCommand": "docker compose up -d",
