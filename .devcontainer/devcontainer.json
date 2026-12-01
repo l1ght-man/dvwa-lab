@@ -1,0 +1,17 @@
+{
+  "name": "DVWA Lab",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "onCreateCommand": "docker compose pull",
+  "postStartCommand": "docker compose up -d",
+  "forwardPorts": [4280],
+  "portsAttributes": {
+    "4280": {
+      "label": "DVWA",
+      "onAutoForward": "openBrowser",
+      "visibility": "public"
+    }
+  }
+}
