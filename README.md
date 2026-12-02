@@ -42,6 +42,8 @@ Set **DVWA Security → Low** first, then work through SQL Injection, XSS, File 
 
 Lots of it you can do right in the browser tab with F12 DevTools. To hit DVWA with **Burp** or **sqlmap** from Kali, give it a public URL: in the codespace open the **Ports** tab at the bottom → right-click **DVWA (4280)** → **Port Visibility → Public** → copy the URL and point your tools at it.
 
+![Ports → right-click DVWA (4280) → Port Visibility → Public](docs/06-port-public.png)
+
 > Skip this and the URL asks for a GitHub login. Making it **Public** is what lets Kali reach it.
 
 ---
