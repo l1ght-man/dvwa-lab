@@ -16,6 +16,18 @@ for i in $(seq 1 90); do
   sleep 2
 done
 
+# DVWA pins its session cookie to the Host it sees, which behind the Codespaces
+# HTTPS proxy is "localhost" -- so a real browser on *.app.github.dev rejects the
+# cookie and every login silently bounces back to the login page. Make the cookie
+# host-only (domain = null) so it's valid on whatever host the browser used.
+echo "[setup] patching session cookie domain for proxy access..."
+for i in $(seq 1 30); do
+  if docker compose exec -T dvwa sed -i "s/parse_url(\$_SERVER\['HTTP_HOST'\], PHP_URL_HOST)/null/" /var/www/html/dvwa/includes/dvwaPage.inc.php 2>/dev/null; then
+    break
+  fi
+  sleep 2
+done
+
 echo "[setup] waiting for the database..."
 for i in $(seq 1 90); do
   docker compose exec -T db sh -lc 'mariadb -uroot -pdvwa -e "SELECT 1" dvwa' >/dev/null 2>&1 && break
